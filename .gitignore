@@ -23,3 +23,9 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Runtime logs
+*.log
+
+# Generated Aiken output (shared Blueprint is tracked separately)
+/on-chain/plutus.json
